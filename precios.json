@@ -1,108 +1,108 @@
-  },
-  "MELI": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",
-   "p": 1467
-  },
-  "MSFT": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",{
- "actualizado": "valor inicial",
+{
+ "actualizado": "2026-12-06 22:08 UTC",
  "errores": [],
  "precios": {
   "ADBE": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 234.8
+   "p": 218.6
   },
   "AMP": {
-   "fecha": null,
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 4.49
+   "p": 4.62
   },
   "BKNG": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",
-   "p": 149.5
-  },
-  "DMX": {
-   "fecha": null,
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "CAD",
-   "p": 0.35
-  },
-  "GOOGL": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",
-   "p": 275
-
-   "p": 492.9
-  },
-  "MU": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",
-   "p": 647
-  },
-  "NFLX": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
-   "moneda": "USD",
-   "p": 60.9
-  },
-  "NVDA": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
    "p": 150.5
   },
-  "NVO": {
-   "fecha": "2026-11-24",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+  "DMX": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "CAD",
+   "p": 0.26
+  },
+  "GOOGL": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 40.31
+   "p": 285.39
+  },
+  "MELI": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 1479.54
+  },
+  "MSFT": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 450.0
+  },
+  "MU": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 727.08
+  },
+  "NFLX": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 57.98
+  },
+  "NVDA": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 138.81
+  },
+  "NVO": {
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 41.23
   },
   "NXT": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 0.92
+   "p": 0.939
   },
   "OHLA": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 0.32
+   "p": 0.341
   },
   "PDD": {
-   "fecha": null,
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 86.4
+   "p": 83.94
   },
   "PYPL": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 57.8
+   "p": 57.51
   },
   "SMCI": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 23.76
+   "p": 24.53
   },
   "UBER": {
-   "fecha": "2026-11-27",
-   "fuente": "Valor inicial del panel (27-11-2026)",
+   "fecha": "2026-12-04",
+   "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 66.3
+   "p": 64.56
   }
  }
 }
