@@ -1,0 +1,108 @@
+  },
+  "MELI": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 1467
+  },
+  "MSFT": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",{
+ "actualizado": "valor inicial",
+ "errores": [],
+ "precios": {
+  "ADBE": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 234.8
+  },
+  "AMP": {
+   "fecha": null,
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "EUR",
+   "p": 4.49
+  },
+  "BKNG": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 149.5
+  },
+  "DMX": {
+   "fecha": null,
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "CAD",
+   "p": 0.35
+  },
+  "GOOGL": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 275
+
+   "p": 492.9
+  },
+  "MU": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 647
+  },
+  "NFLX": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 60.9
+  },
+  "NVDA": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 150.5
+  },
+  "NVO": {
+   "fecha": "2026-11-24",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 40.31
+  },
+  "NXT": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "EUR",
+   "p": 0.92
+  },
+  "OHLA": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "EUR",
+   "p": 0.32
+  },
+  "PDD": {
+   "fecha": null,
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 86.4
+  },
+  "PYPL": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 57.8
+  },
+  "SMCI": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 23.76
+  },
+  "UBER": {
+   "fecha": "2026-11-27",
+   "fuente": "Valor inicial del panel (27-11-2026)",
+   "moneda": "USD",
+   "p": 66.3
+  }
+ }
+}
