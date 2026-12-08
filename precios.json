@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-06 22:08 UTC",
+ "actualizado": "2026-12-08 07:49 UTC",
  "errores": [],
  "precios": {
   "ADBE": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 218.6
+   "p": 214.91
   },
   "AMP": {
    "fecha": "2026-12-04",
@@ -15,58 +15,58 @@
    "p": 4.62
   },
   "BKNG": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 150.5
+   "p": 148.69
   },
   "DMX": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "CAD",
-   "p": 0.26
+   "p": 0.24
   },
   "GOOGL": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 285.39
+   "p": 287.75
   },
   "MELI": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 1479.54
+   "p": 1467.1
   },
   "MSFT": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 450.0
+   "p": 458.57
   },
   "MU": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 727.08
+   "p": 678.12
   },
   "NFLX": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 57.98
+   "p": 58.98
   },
   "NVDA": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 138.81
+   "p": 130.87
   },
   "NVO": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 41.23
+   "p": 40.91
   },
   "NXT": {
    "fecha": "2026-12-04",
@@ -81,28 +81,28 @@
    "p": 0.341
   },
   "PDD": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 83.94
+   "p": 86.68
   },
   "PYPL": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 57.51
+   "p": 57.84
   },
   "SMCI": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 24.53
+   "p": 23.08
   },
   "UBER": {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-07",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 64.56
+   "p": 63.86
   }
  }
 }
