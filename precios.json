@@ -1,108 +1,108 @@
 {
- "actualizado": "2026-12-19 01:29 UTC",
+ "actualizado": "2026-12-22 03:26 UTC",
  "errores": [],
  "precios": {
   "ADBE": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 202.45
+   "p": 202.61
   },
   "AMP": {
-   "fecha": "2026-12-17",
-   "fuente": "Yahoo Finance",
-   "moneda": "EUR",
-   "p": 4.77
-  },
-  "BKNG": {
-   "fecha": "2026-12-17",
-   "fuente": "Yahoo Finance",
-   "moneda": "USD",
-   "p": 148.21
-  },
-  "DMX": {
    "fecha": "2026-12-18",
    "fuente": "Yahoo Finance",
+   "moneda": "EUR",
+   "p": 4.81
+  },
+  "BKNG": {
+   "fecha": "2026-12-21",
+   "fuente": "Yahoo Finance",
+   "moneda": "USD",
+   "p": 151.25
+  },
+  "DMX": {
+   "fecha": "2026-12-21",
+   "fuente": "Yahoo Finance",
    "moneda": "CAD",
-   "p": 0.275
+   "p": 0.25
   },
   "GOOGL": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 279.92
+   "p": 290.16
   },
   "MELI": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 1445.3199
+   "p": 1488.75
   },
   "MSFT": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 439.2
+   "p": 458.76
   },
   "MU": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 859.81
+   "p": 800.0
   },
   "NFLX": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 60.48
+   "p": 63.07
   },
   "NVDA": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 137.77
+   "p": 141.44
   },
   "NVO": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 40.21
+   "p": 38.14
   },
   "NXT": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-18",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 0.902
+   "p": 0.94
   },
   "OHLA": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 0.4046
+   "p": 3.96
   },
   "PDD": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 86.29
+   "p": 87.74
   },
   "PYPL": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 54.24
+   "p": 55.42
   },
   "SMCI": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 25.44
+   "p": 26.45
   },
   "UBER": {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "USD",
-   "p": 58.93
+   "p": 60.42
   }
  }
 }
