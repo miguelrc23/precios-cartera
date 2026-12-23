@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 03:26 UTC",
+ "actualizado": "2026-12-23 02:41 UTC",
  "errores": [],
  "precios": {
   "ADBE": {
@@ -9,10 +9,10 @@
    "p": 202.61
   },
   "AMP": {
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 4.81
+   "p": 4.94
   },
   "BKNG": {
    "fecha": "2026-12-21",
@@ -21,10 +21,10 @@
    "p": 151.25
   },
   "DMX": {
-   "fecha": "2026-12-21",
+   "fecha": "2026-12-22",
    "fuente": "Yahoo Finance",
    "moneda": "CAD",
-   "p": 0.25
+   "p": 0.24
   },
   "GOOGL": {
    "fecha": "2026-12-21",
@@ -69,10 +69,10 @@
    "p": 38.14
   },
   "NXT": {
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-21",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 0.94
+   "p": 0.954
   },
   "OHLA": {
    "fecha": "2026-12-21",
