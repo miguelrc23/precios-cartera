@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 02:59 UTC",
+ "actualizado": "2027-01-02 02:48 UTC",
  "errores": [],
  "precios": {
   "ADBE": {
@@ -9,10 +9,10 @@
    "p": 202.2
   },
   "AMP": {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 6.09
+   "p": 6.11
   },
   "BKNG": {
    "fecha": "2026-12-31",
@@ -69,16 +69,16 @@
    "p": 39.7
   },
   "NXT": {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 1.036
+   "p": 1.04
   },
   "OHLA": {
-   "fecha": "2026-12-30",
+   "fecha": "2026-12-31",
    "fuente": "Yahoo Finance",
    "moneda": "EUR",
-   "p": 4.08
+   "p": 4.105
   },
   "PDD": {
    "fecha": "2026-12-31",
